@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RogerToggle</string>
+    <string name="complication_label">Roger Mode</string>
+    <string name="mute_complication_label">Roger Mute</string>
+    <string name="tile_label">Roger Mic Controls</string>
+</resources>
